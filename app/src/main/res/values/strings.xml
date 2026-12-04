@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">CELL RADAR</string>
+    <string name="nav_dashboard">Overview</string><string name="nav_cells">Cells</string><string name="nav_analytics">Analytics</string><string name="nav_settings">Settings</string>
+    <string name="dashboard_title">Network overview</string><string name="serving_cell">Serving cell</string><string name="nearby_cells">Reported cells</string>
+    <string name="refresh">Refresh scan</string><string name="last_scan">Last scan</string><string name="no_data">No cellular observations yet</string>
+    <string name="permission_title">Location permission required</string><string name="permission_message">Android requires precise location permission for applications to read cellular cell information. CELL RADAR processes scans locally unless you explicitly enable an external lookup.</string>
+    <string name="grant_permission">Grant permission</string><string name="scan_status">Scan status</string><string name="unknown">Unavailable</string>
+    <string name="settings_title">Settings &amp; privacy</string><string name="external_lookup">Allow external cell geolocation</string>
+    <string name="external_lookup_desc">When enabled, valid cellular identifiers are sent to OpenCellID only after you initiate a lookup.</string>
+    <string name="clear_history">Clear local scan history</string><string name="history">Scan history</string><string name="sim_management">SIM management</string>
+    <string name="about_privacy">About &amp; privacy</string><string name="estimated_location">Estimated cell location</string>
+    <string name="search_cells">Search by Cell ID</string><string name="filter_all">All technologies</string>
+
+    <string name="nav_nearby">Nearby</string>
+    <string name="nearby_title">WIRELESS DISCOVERY</string>
+    <string name="nearby_intro">Foreground, time-limited discovery of Bluetooth LE, Classic Bluetooth, nearby Wi-Fi access points and advertised services on your current local network.</string>
+    <string name="nearby_scan_status">DISCOVERY STATUS</string>
+    <string name="nearby_ready">Ready. Tap Start scan to begin.</string>
+    <string name="nearby_count_zero">0 observations</string>
+    <string name="nearby_count">%1$d observations</string>
+    <string name="nearby_start_scan">Start 14-second scan</string>
+    <string name="nearby_scanning">Scanning nearby radios and local services…</string>
+    <string name="nearby_scanning_button">Scanning…</string>
+    <string name="nearby_read_nfc">Read an NFC tag</string>
+    <string name="nearby_hardware_title">Hardware capability check</string>
+    <string name="nearby_technology_limits">NFC requires the tag to be brought very close to the phone. UWB and Wi-Fi RTT are not passive discovery systems: accurate ranging needs compatible peer devices or access points and an explicit session. Cellular cells are inspected in the Cells tab.</string>
+    <string name="nearby_results">DISCOVERED OBSERVATIONS</string>
+    <string name="nearby_empty">No observations yet. Start a scan, enable Bluetooth/Wi-Fi, and ensure the needed permissions are granted.</string>
+    <string name="nearby_permissions_missing">Some permissions were denied. Wi-Fi scan results require precise location permission on Android.</string>
+    <string name="available">Available</string>
+    <string name="not_available">Not available</string>
+    <string name="nfc_not_supported">This phone does not report NFC hardware support.</string>
+
+    <string name="nearby_export_csv">Export CSV</string>
+    <string name="nearby_export_json">Export JSON</string>
+    <string name="nearby_export_preparing">Preparing nearby-device export…</string>
+    <string name="nearby_export_failed">Export failed: %1$s</string>
+    <string name="nearby_export_share_title">Share nearby observations</string>
+
+    <string name="nearby_status_preparing">Preparing Bluetooth, Wi-Fi and local-service discovery…</string>
+    <string name="nearby_status_bluetooth_permission_missing">Bluetooth skipped: grant the nearby Bluetooth permissions first.</string>
+    <string name="nearby_status_bt_no_adapter">This device has no Bluetooth adapter.</string>
+    <string name="nearby_status_bt_off">Bluetooth is off. Enable Bluetooth and scan again.</string>
+    <string name="nearby_status_ble_unavailable">Bluetooth is enabled, but BLE scanning is unavailable on this device.</string>
+    <string name="nearby_status_ble_error">BLE scan failed (Android error %1$d). Check Bluetooth state and permissions.</string>
+    <string name="nearby_status_bt_permission_denied">Bluetooth permission denied by Android.</string>
+    <string name="nearby_status_bt_error">Bluetooth discovery unavailable: %1$s</string>
+    <string name="nearby_status_classic_error">Classic Bluetooth discovery could not start: %1$s</string>
+    <string name="nearby_status_wifi_location">Wi-Fi scan skipped: Android requires location permission and Location Services for nearby AP results.</string>
+    <string name="nearby_status_wifi_off">Wi-Fi is disabled or unavailable. Enable Wi-Fi and scan again.</string>
+    <string name="nearby_status_wifi_requested">Wi-Fi scan requested; waiting for the platform result.</string>
+    <string name="nearby_status_wifi_cached">Wi-Fi scan was throttled or rejected; displaying cached AP results when available.</string>
+    <string name="nearby_status_wifi_permission_denied">Wi-Fi scan permission denied by Android.</string>
+    <string name="nearby_status_wifi_error">Wi-Fi scan unavailable: %1$s</string>
+    <string name="nearby_status_wifi_updated">Wi-Fi results updated.</string>
+    <string name="nearby_status_wifi_loaded">Wi-Fi results loaded from cache.</string>
+    <string name="nearby_status_wifi_blocked">Android blocked Wi-Fi result access. Check location permission and Location Services.</string>
+    <string name="nearby_status_wifi_read_error">Could not read Wi-Fi results: %1$s</string>
+    <string name="nearby_status_lan_unavailable">Local service discovery is unavailable on this Android build.</string>
+    <string name="nearby_status_lan_error">Local network service discovery unavailable: %1$s</string>
+    <string name="nearby_status_found">Found %1$d wireless observations.</string>
+    <string name="nearby_status_service_lost">A local service is no longer being advertised.</string>
+    <string name="nearby_status_finished">Scan finished. %1$d observations collected. Results are local and may include cached broadcasts.</string>
+    <string name="nearby_status_stopped">Discovery stopped because this screen is no longer active.</string>
+</resources>

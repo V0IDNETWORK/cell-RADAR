@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">CELL RADAR</string>
+    <string name="nav_dashboard">نمای کلی</string><string name="nav_cells">سلول‌ها</string><string name="nav_analytics">تحلیل</string><string name="nav_settings">تنظیمات</string>
+    <string name="dashboard_title">نمای شبکه</string><string name="serving_cell">سلول سرویس‌دهنده</string><string name="nearby_cells">سلول‌های گزارش‌شده</string>
+    <string name="refresh">به‌روزرسانی اسکن</string><string name="last_scan">آخرین اسکن</string><string name="no_data">هنوز مشاهده‌ای از شبکه ثبت نشده است</string>
+    <string name="permission_title">مجوز مکان لازم است</string><string name="permission_message">اندروید برای دسترسی برنامه‌ها به اطلاعات سلول‌های شبکه، مجوز مکان دقیق را الزامی می‌داند. اطلاعات اسکن در دستگاه می‌ماند، مگر اینکه جست‌وجوی خارجی را صریحاً فعال کنید.</string>
+    <string name="grant_permission">اعطای مجوز</string><string name="scan_status">وضعیت اسکن</string><string name="unknown">در دسترس نیست</string>
+    <string name="settings_title">تنظیمات و حریم خصوصی</string><string name="external_lookup">اجازه مکان‌یابی خارجی سلول</string>
+    <string name="external_lookup_desc">در صورت فعال بودن، شناسه‌های معتبر فقط پس از درخواست شما به OpenCellID ارسال می‌شوند.</string>
+    <string name="clear_history">پاک‌کردن تاریخچه محلی</string><string name="history">تاریخچه اسکن</string><string name="sim_management">مدیریت سیم‌کارت</string>
+    <string name="about_privacy">درباره و حریم خصوصی</string><string name="estimated_location">موقعیت تخمینی سلول</string>
+    <string name="search_cells">جست‌وجو با شناسه سلول</string><string name="filter_all">همه فناوری‌ها</string>
+
+    <string name="nav_nearby">اطراف</string>
+    <string name="nearby_title">کشف بی‌سیم</string>
+    <string name="nearby_intro">کشف زمان‌دار و در حالت فعالِ دستگاه‌های Bluetooth LE، بلوتوث کلاسیک، شبکه‌های Wi-Fi قابل مشاهده و سرویس‌های اعلام‌شده در شبکه محلی متصل.</string>
+    <string name="nearby_scan_status">وضعیت شناسایی</string>
+    <string name="nearby_ready">آماده؛ برای شروع، اسکن را بزنید.</string>
+    <string name="nearby_count_zero">۰ مشاهده</string>
+    <string name="nearby_count">%1$d مشاهده</string>
+    <string name="nearby_start_scan">شروع اسکن ۱۴ ثانیه‌ای</string>
+    <string name="nearby_scanning">در حال اسکن رادیوها و سرویس‌های شبکه محلی…</string>
+    <string name="nearby_scanning_button">در حال اسکن…</string>
+    <string name="nearby_read_nfc">خواندن تگ NFC</string>
+    <string name="nearby_hardware_title">بررسی قابلیت‌های سخت‌افزاری</string>
+    <string name="nearby_technology_limits">برای خواندن NFC باید تگ را بسیار نزدیک گوشی بگیرید. UWB و Wi-Fi RTT اسکنر غیرفعال نیستند؛ فاصله‌یابی دقیق به دستگاه یا اکسس‌پوینت سازگار و شروع یک نشست مشخص نیاز دارد. سلول‌های مخابراتی در زبانه شبکه سلولی بررسی می‌شوند.</string>
+    <string name="nearby_results">مشاهده‌های شناسایی‌شده</string>
+    <string name="nearby_empty">هنوز موردی شناسایی نشده است. اسکن را شروع کنید، بلوتوث و Wi-Fi را روشن کنید و مجوزهای لازم را بدهید.</string>
+    <string name="nearby_permissions_missing">برخی مجوزها رد شده‌اند. اندروید برای مشاهده شبکه‌های Wi-Fi نزدیک، مجوز مکان دقیق را لازم می‌داند.</string>
+    <string name="available">پشتیبانی می‌شود</string>
+    <string name="not_available">پشتیبانی نمی‌شود</string>
+    <string name="nfc_not_supported">این گوشی پشتیبانی سخت‌افزاری NFC را گزارش نمی‌کند.</string>
+
+    <string name="nearby_export_csv">خروجی CSV</string>
+    <string name="nearby_export_json">خروجی JSON</string>
+    <string name="nearby_export_preparing">در حال آماده‌سازی خروجی دستگاه‌های اطراف…</string>
+    <string name="nearby_export_failed">ساخت خروجی ناموفق بود: %1$s</string>
+    <string name="nearby_export_share_title">اشتراک‌گذاری مشاهدات اطراف</string>
+
+    <string name="nearby_status_preparing">در حال آماده‌سازی شناسایی Bluetooth، Wi-Fi و سرویس‌های شبکه محلی…</string>
+    <string name="nearby_status_bluetooth_permission_missing">اسکن بلوتوث انجام نشد؛ ابتدا مجوز دستگاه‌های نزدیک را فعال کنید.</string>
+    <string name="nearby_status_bt_no_adapter">این دستگاه آداپتور Bluetooth ندارد.</string>
+    <string name="nearby_status_bt_off">بلوتوث خاموش است. آن را روشن کنید و دوباره اسکن کنید.</string>
+    <string name="nearby_status_ble_unavailable">بلوتوث روشن است، اما اسکن BLE در این دستگاه در دسترس نیست.</string>
+    <string name="nearby_status_ble_error">اسکن BLE با خطای اندروید %1$d مواجه شد. وضعیت بلوتوث و مجوزها را بررسی کنید.</string>
+    <string name="nearby_status_bt_permission_denied">اندروید مجوز Bluetooth را رد کرد.</string>
+    <string name="nearby_status_bt_error">شناسایی Bluetooth در دسترس نیست: %1$s</string>
+    <string name="nearby_status_classic_error">شروع شناسایی بلوتوث کلاسیک ممکن نشد: %1$s</string>
+    <string name="nearby_status_wifi_location">اسکن Wi-Fi انجام نشد؛ اندروید برای مشاهده Access Pointها مجوز مکان و روشن‌بودن Location Services را لازم می‌داند.</string>
+    <string name="nearby_status_wifi_off">Wi-Fi خاموش یا در دسترس نیست. آن را روشن کنید و دوباره اسکن کنید.</string>
+    <string name="nearby_status_wifi_requested">درخواست اسکن Wi-Fi ارسال شد؛ منتظر نتیجه اندروید هستیم.</string>
+    <string name="nearby_status_wifi_cached">اسکن تازه Wi-Fi محدود یا رد شد؛ در صورت وجود، نتایج ذخیره‌شده نمایش داده می‌شود.</string>
+    <string name="nearby_status_wifi_permission_denied">اندروید مجوز اسکن Wi-Fi را رد کرد.</string>
+    <string name="nearby_status_wifi_error">اسکن Wi-Fi در دسترس نیست: %1$s</string>
+    <string name="nearby_status_wifi_updated">نتایج Wi-Fi به‌روزرسانی شد.</string>
+    <string name="nearby_status_wifi_loaded">نتایج Wi-Fi از حافظه موقت اندروید خوانده شد.</string>
+    <string name="nearby_status_wifi_blocked">اندروید دسترسی به نتایج Wi-Fi را مسدود کرد. مجوز مکان و Location Services را بررسی کنید.</string>
+    <string name="nearby_status_wifi_read_error">خواندن نتایج Wi-Fi ممکن نشد: %1$s</string>
+    <string name="nearby_status_lan_unavailable">شناسایی سرویس‌های شبکه محلی در این نسخه اندروید در دسترس نیست.</string>
+    <string name="nearby_status_lan_error">شناسایی سرویس‌های شبکه محلی ممکن نشد: %1$s</string>
+    <string name="nearby_status_found">تعداد %1$d مشاهده بی‌سیم شناسایی شد.</string>
+    <string name="nearby_status_service_lost">یک سرویس محلی دیگر در حال اعلام حضور نیست.</string>
+    <string name="nearby_status_finished">اسکن پایان یافت؛ %1$d مشاهده ثبت شد. نتایج محلی هستند و ممکن است شامل داده‌های ذخیره‌شده باشند.</string>
+    <string name="nearby_status_stopped">با خروج از این صفحه، شناسایی متوقف شد.</string>
+</resources>

@@ -1,0 +1,4 @@
+-keepattributes Signature
+-keepattributes *Annotation*
+-keep class com.cellradar.data.remote.** { *; }
+-keep class com.google.gson.** { *; }

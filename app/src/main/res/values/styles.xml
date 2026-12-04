@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.CellRadar" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/radar_primary</item><item name="colorPrimaryVariant">@color/radar_secondary</item>
+        <item name="colorSecondary">@color/radar_secondary</item><item name="android:statusBarColor">@color/radar_background</item>
+        <item name="android:navigationBarColor">@color/radar_background</item><item name="android:windowLightStatusBar">false</item>
+        <item name="android:fontFamily">sans</item><item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>

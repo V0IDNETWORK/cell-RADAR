@@ -1,0 +1,5 @@
+<resources>
+    <color name="radar_background">#0B1120</color><color name="radar_surface">#151F32</color><color name="radar_elevated">#1E293B</color>
+    <color name="radar_primary">#38BDF8</color><color name="radar_secondary">#818CF8</color><color name="radar_success">#22C55E</color>
+    <color name="radar_warning">#F59E0B</color><color name="radar_error">#EF4444</color><color name="radar_text">#F8FAFC</color><color name="radar_muted">#94A3B8</color>
+</resources>
